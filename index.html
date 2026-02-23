@@ -1,0 +1,180 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+	<title>Vis & Society Assignment 3</title>
+	<link rel="stylesheet" href="https://vis-society.github.io/assignments/report.css" />
+	<nav>
+		<a href=""></a>
+	</nav>
+</head>
+
+<body>
+	<header>
+		<h1>
+			<small>Assignment 3</small>
+			Visualization Critique & Redesign
+		</h1>
+
+		<p>
+			<strong>Tiger Chaisutyakorn</strong> — <em>tigercha@mit.edu</em>
+		</p>
+	</header>
+
+	<main>
+		<section>
+			<h2>Reading & Critique</h2>
+
+			<figure>
+				<img src="https://vis-society.github.io/assets/imgs/covid-spiral.png" alt="" />
+			</figure>
+
+			<p>
+				This visualization shows the number of new COVID-19 cases in the United States from January 2020 to January 2022.
+			</p>
+
+			<ul>
+				<li>The number of new cases first peak around December 2020 to January 2021.</li>
+				<li>The number of cases decrease with the least amount of cases around June to July 2021.</li>
+				<li>The number of cases increase again and largely increases in January 2022 which the data ended</li>
+			</ul>
+
+			<p>
+				<b>Design Critique:</b>
+			</p>
+
+			<p>
+				The design cleverly used the spiral to show pattern of continuous time in the data. 
+				I think the dashed lines are a really clever and helpful cues that guide the reader to compare the data between each year.
+				This will be very helpful if the COVID-19 infection has a seasonal pattern. 
+				If the pandemic last longer for few more years, or if the data is instead on other seasonal epidemic disease, such as influenza, 
+				this visualization will highlight the seasonal variation of the data.
+			</p>
+			<p>
+				The use of the band width to represent the number of new cases force the user to look at the trend of the data,
+				rather than the exact number of cases. This desgin choice shows that the author has specific aim in communicating this data.
+				This extreme abstraction of the data is highly context-specific. 
+				It might not be suitable where the reader needs to know the exact number of cases.
+				But the design is very unique, so it is very effective in grabbing the reader's attention.
+			</p>
+			<p>
+				Another comment about the design is the use of spiral and circular pattern. When it comes to the circular visual, especially in time domain, humans usually read the data in a clockwise direction.
+				It might not be true in the spiral pattern. Personally, I tend to read the spiral from outside to inside, which in this visualization is in the counter-clockwise direction.
+				This creates conflict in the way I read the data.
+		</section>
+
+		<section>
+			<h2>Visualization Sketches</h2>
+
+			<p>
+				The purposes of the original visualization are
+			</p>
+			<ul>
+				<li>To grab the reader attention</li>
+				<li>Inform the reader about the COVID trend. (trend composes of 2 components: number and time)</li>
+			</ul>
+			<p>
+				In the skeches, I try to keep these purposes in mind. My main question is how to represent time in the visualization.
+			</p>
+
+      		<figure>
+				<img src="plots/sketch1.png" alt="" />
+				<figcaption>
+					Destuctured Spiral
+				</figcaption>
+			</figure>
+
+			<p>
+				Design Rationale for Sketch 1:
+			</p>
+
+			<ul>
+				<li>I like the idea of using flow of the line to represent the temporal flow of the data.</li>
+				<li>In this vis, I unfolded the spiral to make it more like a journey.</li>
+				<li>The design still keeps the temporal trend but it lose the ability to compare across years. 
+				It also distort the line length of each year, so it is hard to make a direct comparison. 
+		</li>
+			</ul>
+
+
+			<figure>
+				<img src="plots/sketch2.png" alt="" />
+				<figcaption>
+					Depth Plot?
+				</figcaption>
+			</figure>
+
+			<p>
+				Design Rationale for Sketch 2:
+			</p>
+
+			<ul>
+				<li>I tried to think of multiple ways to encode time in the visualization.</li>
+				<li>In this vis, I used depth (or illusion of depth) to represent time, the deeper in the plot, the further the time progress.</li>
+				<li>To represent the number of cases, I used bar chart projected on to the perspective grid.</li>
+				<li>The use of bar plot usually improve the efficiency of comparing the trend data. However, putting the bar plot with the illusion of depth severly distorted the readability of the bar.</li>
+				<li>This visualization achieves the purpose of drawing the reader's curiosity. But the readability is very limited.</li>
+			</ul>
+			
+
+			<figure>
+				<img src="plots/sketch3.png" alt="" />
+				<figcaption>
+					Monopoly: COVID-19 Edition
+				</figcaption>
+			</figure>
+
+			<p>
+				Design Rationale for Sketch 3:
+			</p>
+
+			<ul>
+				<li>When thinking about encoding time, the standard is through horizontal left to right, or circular clockwise direction.</li>
+				<li>In this vis, I tried to think of other ways that we understand time and sequence.</li>
+				<li>The data cover 3 years period (36 months), which perfectly aligns with the number of Monopoly grid (40 boxes: 4 corners and 36 rectangles).</li>
+				<li>Then one idea and question came up: How are we telling the story of the pandemic to younger generation? This is the rationale for designing it to replicate the Monopoly board.</li>
+			</ul>
+		</section>
+
+		<section>
+			<h2>Final Visualization Design</h2>
+      
+			<figure>
+				<img src="plots/monopoly.png" alt="" />
+				<figcaption>
+					Monopoly: COVID-19 Edition
+				</figcaption>
+			</figure>
+
+		</section>
+
+		<section>
+			<h2>Final Writeup</h2>
+
+			<p>
+			This visualization is designed not only to convey the information about COVID-19 trend, but also want tell the story of the pandemic to the younger generation.
+			The design was inspired by the Monopoly board game. The temporal information is encoded in clockwise direction, starting from bottom-right corner.
+			The number of new cases is represented by the bar plot for each month. There is also a grid lines to help the reader to gauge the number of new cases.
+			</p>
+
+			<p>
+			Comparing to the original visualization, we acheive similar purpose of conveying the trend of the new cases across the time period.
+			But we sacrifice the ability to compare across years for the more playful design. 
+			This will attact more attention from the younger reader who may didn't have direct experience of the pandemic.
+			The additional advantage of this design is that we can easily add more narrations of the significant events happening during the period.
+			Improving the storytelling aspect of this visualization.
+      		</p>
+
+			<p>
+			One concern about this design is also its playful design. The pandemic is an devastating event in modern human history, and there are many people who lost their loved ones during the pandemic. 
+			Too playful design might be perceived as insensitive to the people who are affected by the pandemic.
+			</p>
+		</section>
+		<section>
+			<h2>Reference</h2>
+			<ul>
+				<li>Association of Immunication Managers, COVID-19 Response: Timeline of Events and Major Milestones ref:https://www.immunizationmanagers.org/content/uploads/2022/09/COVID-19-Timeline-for-Pandemic-Lessons-Learned-2022-AIM-Conference.pdf</li>
+			</ul>
+		</section>
+	</main>
+</body>
+</html>
